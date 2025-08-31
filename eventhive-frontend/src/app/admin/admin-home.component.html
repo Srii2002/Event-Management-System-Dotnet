@@ -1,0 +1,48 @@
+<div class="admin-dashboard">
+  <h2>Admin Dashboard</h2>
+ 
+  <div class="actions">
+    <button (click)="goToAddEvent()" class="btn btn-primary">➕ Add Event</button>
+    <button (click)="goToBookings()" class="btn btn-success">📑 Manage Bookings</button>
+  </div>
+ 
+  <h3>Manage Events</h3>
+  <table class="table table-striped" *ngIf="events.length > 0; else noEvents">
+    <thead>
+      <tr>
+        <th>Title</th>
+        <th>Category</th>
+        <th>Start</th>
+        <th>End</th>
+        <th>Price</th>
+        <th>Capacity</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let ev of events">
+        <td>{{ ev.title }}</td>
+        <td>{{ ev.category }}</td>
+        <td>{{ ev.startUtc | date:'short' }}</td>
+        <td>{{ ev.endUtc | date:'short' }}</td>
+        <td>₹{{ ev.price }}</td>
+        <td>{{ ev.capacity }}</td>
+        <td>
+          <td>
+  <button class="btn btn-primary btn-sm" (click)="goToUpdateEvent(ev.id)">
+    <i class="fas fa-edit"></i> Update
+  </button>
+  <button class="btn btn-danger btn-sm" (click)="deleteEvent(ev.id)">
+    <i class="fas fa-trash"></i> Delete
+  </button>
+</td>
+        
+      </tr>
+    </tbody>
+  </table>
+ 
+  <ng-template #noEvents>
+    <p>No events available.</p>
+  </ng-template>
+</div>
+ 

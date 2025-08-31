@@ -1,0 +1,15 @@
+<div class="cart-container" *ngIf="booking">
+  <h2>🛒 Your Cart</h2>
+  <div class="cart-item">
+    <h3>{{ booking.event.title }}</h3>
+    <p>Category: {{ booking.event.category }}</p>
+    <p>Tickets: {{ booking.quantity }}</p>
+    <p>Amount: ₹{{ booking.amount }}</p>
+    <p>Status: <strong>{{ booking.status }}</strong></p>
+  </div>
+  <button class="btn btn-success" (click)="goToPayment()">Proceed to Payment</button>
+</div>
+ 
+<div *ngIf="!booking">
+  <p>Loading booking...</p>
+</div>

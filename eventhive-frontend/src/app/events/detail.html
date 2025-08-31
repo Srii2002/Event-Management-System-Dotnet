@@ -1,0 +1,9 @@
+<div class="container mt-4" *ngIf="event">
+  <h2>{{ event.title }}</h2>
+  <p><b>When:</b> {{ event.startTime | date:'short' }} - {{ event.endTime | date:'short' }}</p>
+  <p><b>Where:</b> {{ event.location }}</p>
+  <p><b>Price:</b> ₹{{ event.price }}</p>
+  <p><b>Description:</b> {{ event.description }}</p>
+ 
+  <button class="btn btn-success" (click)="bookTickets()">Book Tickets</button>
+</div>

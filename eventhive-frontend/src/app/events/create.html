@@ -1,0 +1,16 @@
+<div class="container mt-4">
+  <h2>Create Event (Admin)</h2>
+  <form (submit)="create(); $event.preventDefault()">
+    <input [(ngModel)]="event.title" name="title" placeholder="Title" class="form-control mb-2" />
+    <textarea [(ngModel)]="event.description" name="description" placeholder="Description" class="form-control mb-2"></textarea>
+    <input [(ngModel)]="event.category" name="category" placeholder="Category" class="form-control mb-2" />
+    <input [(ngModel)]="event.startUtc" name="startUtc" type="datetime-local" class="form-control mb-2" />
+    <input [(ngModel)]="event.endUtc" name="endUtc" type="datetime-local" class="form-control mb-2" />
+    <input [(ngModel)]="event.location" name="location" placeholder="Location" class="form-control mb-2" />
+    <input [(ngModel)]="event.price" name="price" type="number" placeholder="Price" class="form-control mb-2" />
+    <input [(ngModel)]="event.capacity" name="capacity" type="number" placeholder="Capacity" class="form-control mb-2" />
+    <button class="btn btn-primary">Create</button>
+  </form>
+  <p class="mt-2">{{ message }}</p>
+</div>
+ 

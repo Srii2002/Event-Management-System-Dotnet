@@ -1,0 +1,16 @@
+<div class="container mt-4">
+  <h2>My Bookings</h2>
+ 
+  <div *ngIf="bookings.length === 0" class="alert alert-info">
+    No bookings yet.
+  </div>
+ 
+  <ul class="list-group" *ngIf="bookings.length > 0">
+    <li *ngFor="let b of bookings" class="list-group-item">
+      <b>Event:</b> {{b.eventTitle}} |
+      <b>Quantity:</b> {{b.quantity}} |
+      <b>Status:</b> {{b.status}}
+    </li>
+  </ul>
+</div>
+ 
