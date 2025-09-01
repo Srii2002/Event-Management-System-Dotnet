@@ -42,6 +42,7 @@ export class AdminHomeComponent implements OnInit {
     this.router.navigate(['/admin/bookings']);
   }
  
+  
   // Navigate to update event
   goToUpdateEvent(id: number): void {
     this.router.navigate(['/admin/events/update', id]);

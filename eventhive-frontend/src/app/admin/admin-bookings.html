@@ -1,6 +1,13 @@
 <h2>All User Bookings</h2>
  
 <div *ngIf="error" class="alert alert-danger">{{ error }}</div>
+<div class="filters">
+  <input [(ngModel)]="searchUser" placeholder="Search by User" />
+  <input [(ngModel)]="searchEvent" placeholder="Search by Event" />
+  <button (click)="searchBookings()">Search</button>
+  <button (click) ="loadBookings()">Reset</button>
+ 
+</div>
  
 <table *ngIf="bookings.length > 0; else noData" border="1" cellpadding="8">
   <thead>

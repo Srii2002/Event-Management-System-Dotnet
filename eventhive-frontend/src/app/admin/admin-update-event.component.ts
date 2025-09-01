@@ -8,7 +8,8 @@ import { FormsModule } from '@angular/forms';
   selector: 'app-admin-update-event',
   standalone: true,
   templateUrl: './admin-update-event.html',
-  imports: [CommonModule, FormsModule]
+  imports: [CommonModule, FormsModule],
+  styleUrls:['./admin-update-event.css']
 })
 export class AdminUpdateEventComponent implements OnInit {
   eventId!: number;

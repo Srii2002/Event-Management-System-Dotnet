@@ -35,6 +35,13 @@ createBooking(eventId: number, quantity: number) {
   getRevenueByCategory(): Observable<any[]> {
     return this.http.get<any[]>(`${this.apiUrl}/revenue`);
   }
+  searchBookings(user: string, ev: string): Observable<any[]> {
+  let params: any = {};
+  if (user) params.user = user;
+  if (ev) params.ev = ev;
+ 
+  return this.http.get<any[]>(`${this.apiUrl}/search`, { params });
+}
  
   // ✅ NEW: Mark booking as paid (after successful payment)
   markAsPaid(bookingId: number): Observable<any> {
