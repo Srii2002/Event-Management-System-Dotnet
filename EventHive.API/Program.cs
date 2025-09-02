@@ -1,110 +1,145 @@
-﻿using EventHive.API.Data;
-using EventHive.API.Helpers;
-using EventHive.API.Services;
+﻿using EventHive.Api.Data;
+using EventHive.Api.Services;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.IdentityModel.Tokens;
 using Microsoft.OpenApi.Models;
+using System.IdentityModel.Tokens.Jwt;
+using System.Security.Claims;
 using System.Text;
+using System.Text.Json.Serialization;
 
-namespace EventHive.API
+
+namespace EventHive.Api
 {
     public class Program
     {
-        public static void Main(string[] args)
+        public static async Task Main(string[] args)
         {
             var builder = WebApplication.CreateBuilder(args);
 
-            // Add services to container
-            builder.Services.AddControllers();
-            builder.Services.AddEndpointsApiExplorer();
+            // -----------------------------------------------------------------------------
+            // Database
+            // -----------------------------------------------------------------------------
+            builder.Services.AddDbContext<AppDbContext>(opt =>
+                opt.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
 
-            // ✅ Swagger with JWT Auth
+            // -----------------------------------------------------------------------------
+            // Services
+            // -----------------------------------------------------------------------------
+            builder.Services.AddHttpContextAccessor();   // Needed for AuditService
+            builder.Services.AddScoped<JwtService>();
+            builder.Services.AddScoped<NotificationService>();
+            builder.Services.AddScoped<AuditService>();
+
+            builder.Services.AddControllers()
+     .AddJsonOptions(options =>
+     {
+         options.JsonSerializerOptions.Converters.Add(new JsonStringEnumConverter());
+     });
+
+            // -----------------------------------------------------------------------------
+            // Swagger (JWT support)
+            // -----------------------------------------------------------------------------
             builder.Services.AddSwaggerGen(c =>
             {
-                c.SwaggerDoc("v1", new() { Title = "EventHive.API", Version = "v1" });
+                c.SwaggerDoc("v1", new OpenApiInfo
+                {
+                    Title = "EventHive API",
+                    Version = "v1"
+                });
 
-                c.AddSecurityDefinition("Bearer", new OpenApiSecurityScheme
+                var securityScheme = new OpenApiSecurityScheme
                 {
                     Name = "Authorization",
-                    Type = SecuritySchemeType.Http,
-                    Scheme = "Bearer",
-                    BearerFormat = "JWT",
+                    Description = "Enter 'Bearer {token}'",
                     In = ParameterLocation.Header,
-                    Description = "Enter 'Bearer' followed by your token"
-                });
+                    Type = SecuritySchemeType.ApiKey,   // 👈 important!
+                    Scheme = "Bearer",
+                    BearerFormat = "JWT"
+                };
+
+                c.AddSecurityDefinition("Bearer", securityScheme);
 
                 c.AddSecurityRequirement(new OpenApiSecurityRequirement
+    {
+        {
+            new OpenApiSecurityScheme
+            {
+                Reference = new OpenApiReference
                 {
+                    Type = ReferenceType.SecurityScheme,
+                    Id = "Bearer"
+                }
+            },
+            new string[] {}
+        }
+    });
+            });
+
+
+            // -----------------------------------------------------------------------------
+            // JWT Authentication
+            // -----------------------------------------------------------------------------
+            JwtSecurityTokenHandler.DefaultInboundClaimTypeMap.Clear();
+
+            var jwt = builder.Configuration.GetSection("Jwt");
+            var keyBytes = Encoding.UTF8.GetBytes(jwt["Key"]!);
+
+            builder.Services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme)
+                .AddJwtBearer(options =>
+                {
+                    options.TokenValidationParameters = new TokenValidationParameters
                     {
-                        new OpenApiSecurityScheme
+                        ValidateIssuerSigningKey = true,
+                        IssuerSigningKey = new SymmetricSecurityKey(keyBytes),
+
+                        ValidateIssuer = true,
+                        ValidateAudience = true,
+                        ValidIssuer = jwt["Issuer"],        // "EventHive"
+                        ValidAudience = jwt["Audience"],    // "EventHiveUsers"
+
+                        ValidateLifetime = true,
+                        ClockSkew = TimeSpan.Zero,
+
+                        RoleClaimType = ClaimTypes.Role,
+                        NameClaimType = ClaimTypes.NameIdentifier
+                    };
+
+                    // 👇 Debug logging so you see in console why a token failed
+                    options.Events = new JwtBearerEvents
+                    {
+                        OnAuthenticationFailed = ctx =>
                         {
-                            Reference = new OpenApiReference
-                            {
-                                Type = ReferenceType.SecurityScheme,
-                                Id = "Bearer"
-                            }
+                            Console.WriteLine("JWT FAILED: " + ctx.Exception.Message);
+                            return Task.CompletedTask;
                         },
-                        Array.Empty<string>()
-                    }
+                        OnTokenValidated = ctx =>
+                        {
+                            Console.WriteLine("JWT OK for userId=" +
+                                ctx.Principal?.FindFirst(ClaimTypes.NameIdentifier)?.Value);
+                            return Task.CompletedTask;
+                        }
+                    };
                 });
-            });
 
-            // CORS
-            var MyAllowSpecificOrigins = "_myAllowSpecificOrigins";
-            builder.Services.AddCors(options =>
+            // -----------------------------------------------------------------------------
+            // CORS (Angular at localhost:4200)
+            // -----------------------------------------------------------------------------
+            builder.Services.AddCors(opt =>
             {
-                options.AddPolicy(name: MyAllowSpecificOrigins,
-                                  policy =>
-                                  {
-                                      policy.AllowAnyHeader()
-                                            .AllowAnyMethod()
-                                            .AllowCredentials()
-                                            .WithOrigins("http://localhost:4200");
-                                  });
+                opt.AddPolicy("AllowAngular",
+                    policy => policy
+                        .WithOrigins("http://localhost:4200")
+                        .AllowAnyHeader()
+                        .AllowAnyMethod());
             });
-
-            // DB
-            builder.Services.AddDbContext<AppDbContext>(options =>
-                options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
-
-            // JWT
-            var jwtKey = builder.Configuration["Jwt:Key"];
-            var issuer = builder.Configuration["Jwt:Issuer"];
-            var audience = builder.Configuration["Jwt:Audience"];
-            var keyBytes = Encoding.UTF8.GetBytes(jwtKey ?? throw new Exception("JWT Key missing"));
-
-            builder.Services.AddAuthentication(options =>
-            {
-                options.DefaultAuthenticateScheme = JwtBearerDefaults.AuthenticationScheme;
-                options.DefaultChallengeScheme = JwtBearerDefaults.AuthenticationScheme;
-            }).AddJwtBearer(options =>
-            {
-                options.RequireHttpsMetadata = false;
-                options.SaveToken = true;
-                options.TokenValidationParameters = new TokenValidationParameters
-                {
-                    ValidateIssuerSigningKey = true,
-                    IssuerSigningKey = new SymmetricSecurityKey(keyBytes),
-                    ValidateIssuer = true,
-                    ValidIssuer = issuer,
-                    ValidateAudience = true,
-                    ValidAudience = audience,
-                    ValidateLifetime = true,
-                    ClockSkew = TimeSpan.Zero
-                };
-            });
-
-            // DI - helpers & services
-            builder.Services.AddSingleton<JwtService>();
-            builder.Services.AddScoped<AuthService>();
-            builder.Services.AddScoped<EventService>();
-            builder.Services.AddScoped<TicketService>();
-            builder.Services.AddScoped<PaymentService>();
 
             var app = builder.Build();
 
-            // Middleware
+            // -----------------------------------------------------------------------------
+            // Middleware pipeline
+            // -----------------------------------------------------------------------------
             if (app.Environment.IsDevelopment())
             {
                 app.UseSwagger();
@@ -113,14 +148,18 @@ namespace EventHive.API
 
             app.UseHttpsRedirection();
 
-            app.UseCors(MyAllowSpecificOrigins);
+            app.UseCors("AllowAngular");
 
-            app.UseAuthentication();
+            app.UseAuthentication();   // Must be before UseAuthorization
             app.UseAuthorization();
 
             app.MapControllers();
 
             app.Run();
+
+
+
+
         }
     }
 }

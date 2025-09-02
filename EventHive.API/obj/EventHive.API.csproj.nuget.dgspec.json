@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\srikanth.ka\\source\\repos\\ASPNET\\EventHive.API\\EventHive.API.csproj": {}
+    "C:\\Users\\srikanth.ka\\project\\EventHive.Api\\EventHive.Api.csproj": {}
   },
   "projects": {
-    "C:\\Users\\srikanth.ka\\source\\repos\\ASPNET\\EventHive.API\\EventHive.API.csproj": {
+    "C:\\Users\\srikanth.ka\\project\\EventHive.Api\\EventHive.Api.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\srikanth.ka\\source\\repos\\ASPNET\\EventHive.API\\EventHive.API.csproj",
-        "projectName": "EventHive.API",
-        "projectPath": "C:\\Users\\srikanth.ka\\source\\repos\\ASPNET\\EventHive.API\\EventHive.API.csproj",
+        "projectUniqueName": "C:\\Users\\srikanth.ka\\project\\EventHive.Api\\EventHive.Api.csproj",
+        "projectName": "EventHive.Api",
+        "projectPath": "C:\\Users\\srikanth.ka\\project\\EventHive.Api\\EventHive.Api.csproj",
         "packagesPath": "C:\\Users\\srikanth.ka\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\srikanth.ka\\source\\repos\\ASPNET\\EventHive.API\\obj\\",
+        "outputPath": "C:\\Users\\srikanth.ka\\project\\EventHive.Api\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -50,13 +50,13 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "dependencies": {
+            "BCrypt.Net-Next": {
+              "target": "Package",
+              "version": "[4.0.0, )"
+            },
             "Microsoft.AspNetCore.Authentication.JwtBearer": {
               "target": "Package",
               "version": "[8.0.0, )"
-            },
-            "Microsoft.EntityFrameworkCore": {
-              "target": "Package",
-              "version": "[9.0.8, )"
             },
             "Microsoft.EntityFrameworkCore.SqlServer": {
               "target": "Package",
@@ -66,7 +66,7 @@
               "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
               "suppressParent": "All",
               "target": "Package",
-              "version": "[9.0.8, )"
+              "version": "[9.0.0, )"
             },
             "Swashbuckle.AspNetCore": {
               "target": "Package",

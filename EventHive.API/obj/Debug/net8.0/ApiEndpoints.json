@@ -1,8 +1,8 @@
 [
   {
-    "ContainingType": "EventHive.API.Controllers.AdminController",
-    "Method": "GetTickets",
-    "RelativePath": "api/Admin/tickets",
+    "ContainingType": "EventHive.Api.Controllers.AdminController",
+    "Method": "Analytics",
+    "RelativePath": "api/Admin/analytics",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,
@@ -10,17 +10,27 @@
     "ReturnTypes": []
   },
   {
-    "ContainingType": "EventHive.API.Controllers.AdminController",
-    "Method": "GetUsers",
-    "RelativePath": "api/Admin/users",
+    "ContainingType": "EventHive.Api.Controllers.AdminController",
+    "Method": "Audit",
+    "RelativePath": "api/Admin/audit",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,
     "Parameters": [],
-    "ReturnTypes": []
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
   },
   {
-    "ContainingType": "EventHive.API.Controllers.AuthController",
+    "ContainingType": "EventHive.Api.Controllers.AuthController",
     "Method": "Login",
     "RelativePath": "api/Auth/login",
     "HttpMethod": "POST",
@@ -28,33 +38,27 @@
     "Order": 0,
     "Parameters": [
       {
-        "Name": "dto",
-        "Type": "EventHive.API.DTOs.LoginDto",
+        "Name": "req",
+        "Type": "EventHive.Api.Dtos.LoginRequest",
         "IsRequired": true
       }
     ],
-    "ReturnTypes": []
-  },
-  {
-    "ContainingType": "EventHive.API.Controllers.AuthController",
-    "Method": "Register",
-    "RelativePath": "api/Auth/register",
-    "HttpMethod": "POST",
-    "IsController": true,
-    "Order": 0,
-    "Parameters": [
+    "ReturnTypes": [
       {
-        "Name": "dto",
-        "Type": "EventHive.API.DTOs.RegisterDto",
-        "IsRequired": true
+        "Type": "EventHive.Api.Dtos.AuthResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
       }
-    ],
-    "ReturnTypes": []
+    ]
   },
   {
-    "ContainingType": "EventHive.API.Controllers.EventsController",
-    "Method": "GetAll",
-    "RelativePath": "api/Events",
+    "ContainingType": "EventHive.Api.Controllers.AuthController",
+    "Method": "Me",
+    "RelativePath": "api/Auth/me",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,
@@ -62,7 +66,178 @@
     "ReturnTypes": []
   },
   {
-    "ContainingType": "EventHive.API.Controllers.EventsController",
+    "ContainingType": "EventHive.Api.Controllers.AuthController",
+    "Method": "Register",
+    "RelativePath": "api/Auth/register",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "req",
+        "Type": "EventHive.Api.Dtos.RegisterRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "EventHive.Api.Dtos.AuthResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "EventHive.Api.Controllers.BookingsController",
+    "Method": "CreateBooking",
+    "RelativePath": "api/bookings",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "req",
+        "Type": "EventHive.Api.Controllers.BookingRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EventHive.Api.Controllers.BookingsController",
+    "Method": "GetBookingById",
+    "RelativePath": "api/bookings/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EventHive.Api.Controllers.BookingsController",
+    "Method": "MarkAsPaid",
+    "RelativePath": "api/bookings/{id}/pay",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EventHive.Api.Controllers.BookingsController",
+    "Method": "GetAll",
+    "RelativePath": "api/bookings/all",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[EventHive.Api.Models.Booking, EventHive.Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "EventHive.Api.Controllers.BookingsController",
+    "Method": "Mine",
+    "RelativePath": "api/bookings/mine",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[EventHive.Api.Models.Booking, EventHive.Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "EventHive.Api.Controllers.BookingsController",
+    "Method": "SearchBookings",
+    "RelativePath": "api/bookings/search",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "user",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "ev",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[EventHive.Api.Models.Booking, EventHive.Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "EventHive.Api.Controllers.EventsController",
+    "Method": "GetAll",
+    "RelativePath": "api/Events",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "q",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "category",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "date",
+        "Type": "System.Nullable\u00601[[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EventHive.Api.Controllers.EventsController",
     "Method": "Create",
     "RelativePath": "api/Events",
     "HttpMethod": "POST",
@@ -70,16 +245,16 @@
     "Order": 0,
     "Parameters": [
       {
-        "Name": "dto",
-        "Type": "EventHive.API.DTOs.EventDto",
+        "Name": "ev",
+        "Type": "EventHive.Api.Models.Event",
         "IsRequired": true
       }
     ],
     "ReturnTypes": []
   },
   {
-    "ContainingType": "EventHive.API.Controllers.EventsController",
-    "Method": "Get",
+    "ContainingType": "EventHive.Api.Controllers.EventsController",
+    "Method": "GetById",
     "RelativePath": "api/Events/{id}",
     "HttpMethod": "GET",
     "IsController": true,
@@ -94,8 +269,8 @@
     "ReturnTypes": []
   },
   {
-    "ContainingType": "EventHive.API.Controllers.EventsController",
-    "Method": "Update",
+    "ContainingType": "EventHive.Api.Controllers.EventsController",
+    "Method": "UpdateEvent",
     "RelativePath": "api/Events/{id}",
     "HttpMethod": "PUT",
     "IsController": true,
@@ -107,15 +282,15 @@
         "IsRequired": true
       },
       {
-        "Name": "dto",
-        "Type": "EventHive.API.DTOs.EventDto",
+        "Name": "updatedEvent",
+        "Type": "EventHive.Api.Models.Event",
         "IsRequired": true
       }
     ],
     "ReturnTypes": []
   },
   {
-    "ContainingType": "EventHive.API.Controllers.EventsController",
+    "ContainingType": "EventHive.Api.Controllers.EventsController",
     "Method": "Delete",
     "RelativePath": "api/Events/{id}",
     "HttpMethod": "DELETE",
@@ -131,55 +306,28 @@
     "ReturnTypes": []
   },
   {
-    "ContainingType": "EventHive.API.Controllers.PaymentsController",
+    "ContainingType": "EventHive.Api.Controllers.PaymentsController",
     "Method": "Pay",
-    "RelativePath": "api/Payments/pay",
+    "RelativePath": "api/Payments/pay/{bookingId}",
     "HttpMethod": "POST",
     "IsController": true,
     "Order": 0,
     "Parameters": [
       {
-        "Name": "dto",
-        "Type": "EventHive.API.DTOs.PaymentDto",
-        "IsRequired": true
-      }
-    ],
-    "ReturnTypes": []
-  },
-  {
-    "ContainingType": "EventHive.API.Controllers.TicketsController",
-    "Method": "GetTicket",
-    "RelativePath": "api/Tickets/{id}",
-    "HttpMethod": "GET",
-    "IsController": true,
-    "Order": 0,
-    "Parameters": [
-      {
-        "Name": "id",
+        "Name": "bookingId",
         "Type": "System.Int32",
         "IsRequired": true
-      }
-    ],
-    "ReturnTypes": []
-  },
-  {
-    "ContainingType": "EventHive.API.Controllers.TicketsController",
-    "Method": "Book",
-    "RelativePath": "api/Tickets/book",
-    "HttpMethod": "POST",
-    "IsController": true,
-    "Order": 0,
-    "Parameters": [
+      },
       {
-        "Name": "dto",
-        "Type": "EventHive.API.DTOs.TicketBookingDto",
+        "Name": "request",
+        "Type": "EventHive.Api.Controllers.PaymentRequest",
         "IsRequired": true
       }
     ],
     "ReturnTypes": []
   },
   {
-    "ContainingType": "EventHive.API.Controllers.WeatherForecastController",
+    "ContainingType": "EventHive.Api.Controllers.WeatherForecastController",
     "Method": "Get",
     "RelativePath": "WeatherForecast",
     "HttpMethod": "GET",
@@ -188,7 +336,7 @@
     "Parameters": [],
     "ReturnTypes": [
       {
-        "Type": "System.Collections.Generic.IEnumerable\u00601[[EventHive.API.WeatherForecast, EventHive.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[EventHive.Api.WeatherForecast, EventHive.Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",

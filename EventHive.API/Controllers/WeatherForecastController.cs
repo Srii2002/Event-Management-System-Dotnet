@@ -1,6 +1,6 @@
 using Microsoft.AspNetCore.Mvc;
 
-namespace EventHive.API.Controllers
+namespace EventHive.Api.Controllers
 {
     [ApiController]
     [Route("[controller]")]

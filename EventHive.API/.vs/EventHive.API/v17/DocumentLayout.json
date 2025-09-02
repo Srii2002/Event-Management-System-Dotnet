@@ -1,118 +1,66 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\srikanth.ka\\source\\repos\\ASPNET\\EventHive.API\\",
+  "WorkspaceRootPath": "C:\\Users\\srikanth.ka\\project\\EventHive.Api\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{5C9134D0-6F2B-44AD-A2E0-9CE16C2FFDA5}|EventHive.API.csproj|c:\\users\\srikanth.ka\\source\\repos\\aspnet\\eventhive.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{5C9134D0-6F2B-44AD-A2E0-9CE16C2FFDA5}|EventHive.API.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{7ACAFE13-033F-479D-BA99-0A9F29779225}|EventHive.Api.csproj|c:\\users\\srikanth.ka\\project\\eventhive.api\\dtos\\eventdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7ACAFE13-033F-479D-BA99-0A9F29779225}|EventHive.Api.csproj|solutionrelative:dtos\\eventdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5C9134D0-6F2B-44AD-A2E0-9CE16C2FFDA5}|EventHive.API.csproj|c:\\users\\srikanth.ka\\source\\repos\\aspnet\\eventhive.api\\dtos\\eventdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5C9134D0-6F2B-44AD-A2E0-9CE16C2FFDA5}|EventHive.API.csproj|solutionrelative:dtos\\eventdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7ACAFE13-033F-479D-BA99-0A9F29779225}|EventHive.Api.csproj|c:\\users\\srikanth.ka\\project\\eventhive.api\\dtos\\bookingdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7ACAFE13-033F-479D-BA99-0A9F29779225}|EventHive.Api.csproj|solutionrelative:dtos\\bookingdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5C9134D0-6F2B-44AD-A2E0-9CE16C2FFDA5}|EventHive.API.csproj|c:\\users\\srikanth.ka\\source\\repos\\aspnet\\eventhive.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{5C9134D0-6F2B-44AD-A2E0-9CE16C2FFDA5}|EventHive.API.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{7ACAFE13-033F-479D-BA99-0A9F29779225}|EventHive.Api.csproj|c:\\users\\srikanth.ka\\project\\eventhive.api\\data\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7ACAFE13-033F-479D-BA99-0A9F29779225}|EventHive.Api.csproj|solutionrelative:data\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5C9134D0-6F2B-44AD-A2E0-9CE16C2FFDA5}|EventHive.API.csproj|c:\\users\\srikanth.ka\\source\\repos\\aspnet\\eventhive.api\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5C9134D0-6F2B-44AD-A2E0-9CE16C2FFDA5}|EventHive.API.csproj|solutionrelative:controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7ACAFE13-033F-479D-BA99-0A9F29779225}|EventHive.Api.csproj|c:\\users\\srikanth.ka\\project\\eventhive.api\\controllers\\bookingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7ACAFE13-033F-479D-BA99-0A9F29779225}|EventHive.Api.csproj|solutionrelative:controllers\\bookingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5C9134D0-6F2B-44AD-A2E0-9CE16C2FFDA5}|EventHive.API.csproj|c:\\users\\srikanth.ka\\source\\repos\\aspnet\\eventhive.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5C9134D0-6F2B-44AD-A2E0-9CE16C2FFDA5}|EventHive.API.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{9A58F793-6620-4BBB-B074-4928E584E989}|..\\EventHive.Tests\\EventHive.Tests.csproj|c:\\users\\srikanth.ka\\project\\eventhive.tests\\bookingscontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5C9134D0-6F2B-44AD-A2E0-9CE16C2FFDA5}|EventHive.API.csproj|c:\\users\\srikanth.ka\\source\\repos\\aspnet\\eventhive.api\\controllers\\paymentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5C9134D0-6F2B-44AD-A2E0-9CE16C2FFDA5}|EventHive.API.csproj|solutionrelative:controllers\\paymentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7ACAFE13-033F-479D-BA99-0A9F29779225}|EventHive.Api.csproj|c:\\users\\srikanth.ka\\project\\eventhive.api\\controllers\\paymentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7ACAFE13-033F-479D-BA99-0A9F29779225}|EventHive.Api.csproj|solutionrelative:controllers\\paymentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5C9134D0-6F2B-44AD-A2E0-9CE16C2FFDA5}|EventHive.API.csproj|c:\\users\\srikanth.ka\\source\\repos\\aspnet\\eventhive.api\\controllers\\eventscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5C9134D0-6F2B-44AD-A2E0-9CE16C2FFDA5}|EventHive.API.csproj|solutionrelative:controllers\\eventscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{9A58F793-6620-4BBB-B074-4928E584E989}|..\\EventHive.Tests\\EventHive.Tests.csproj|c:\\users\\srikanth.ka\\project\\eventhive.tests\\eventscontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5C9134D0-6F2B-44AD-A2E0-9CE16C2FFDA5}|EventHive.API.csproj|c:\\users\\srikanth.ka\\source\\repos\\aspnet\\eventhive.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5C9134D0-6F2B-44AD-A2E0-9CE16C2FFDA5}|EventHive.API.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{9A58F793-6620-4BBB-B074-4928E584E989}|..\\EventHive.Tests\\EventHive.Tests.csproj|c:\\users\\srikanth.ka\\project\\eventhive.tests\\eventhive.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5C9134D0-6F2B-44AD-A2E0-9CE16C2FFDA5}|EventHive.API.csproj|c:\\users\\srikanth.ka\\source\\repos\\aspnet\\eventhive.api\\migrations\\20250828085528_initial1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5C9134D0-6F2B-44AD-A2E0-9CE16C2FFDA5}|EventHive.API.csproj|solutionrelative:migrations\\20250828085528_initial1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7ACAFE13-033F-479D-BA99-0A9F29779225}|EventHive.Api.csproj|c:\\users\\srikanth.ka\\project\\eventhive.api\\controllers\\eventscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7ACAFE13-033F-479D-BA99-0A9F29779225}|EventHive.Api.csproj|solutionrelative:controllers\\eventscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5C9134D0-6F2B-44AD-A2E0-9CE16C2FFDA5}|EventHive.API.csproj|c:\\users\\srikanth.ka\\source\\repos\\aspnet\\eventhive.api\\migrations\\20250828080238_m6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5C9134D0-6F2B-44AD-A2E0-9CE16C2FFDA5}|EventHive.API.csproj|solutionrelative:migrations\\20250828080238_m6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{9A58F793-6620-4BBB-B074-4928E584E989}|..\\EventHive.Tests\\EventHive.Tests.csproj|c:\\users\\srikanth.ka\\project\\eventhive.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5C9134D0-6F2B-44AD-A2E0-9CE16C2FFDA5}|EventHive.API.csproj|c:\\users\\srikanth.ka\\source\\repos\\aspnet\\eventhive.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5C9134D0-6F2B-44AD-A2E0-9CE16C2FFDA5}|EventHive.API.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7ACAFE13-033F-479D-BA99-0A9F29779225}|EventHive.Api.csproj|c:\\users\\srikanth.ka\\project\\eventhive.api\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7ACAFE13-033F-479D-BA99-0A9F29779225}|EventHive.Api.csproj|solutionrelative:models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5C9134D0-6F2B-44AD-A2E0-9CE16C2FFDA5}|EventHive.API.csproj|c:\\users\\srikanth.ka\\source\\repos\\aspnet\\eventhive.api\\data\\appdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5C9134D0-6F2B-44AD-A2E0-9CE16C2FFDA5}|EventHive.API.csproj|solutionrelative:data\\appdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7ACAFE13-033F-479D-BA99-0A9F29779225}|EventHive.Api.csproj|c:\\users\\srikanth.ka\\project\\eventhive.api\\services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7ACAFE13-033F-479D-BA99-0A9F29779225}|EventHive.Api.csproj|solutionrelative:services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5C9134D0-6F2B-44AD-A2E0-9CE16C2FFDA5}|EventHive.API.csproj|c:\\users\\srikanth.ka\\source\\repos\\aspnet\\eventhive.api\\controllers\\ticketscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5C9134D0-6F2B-44AD-A2E0-9CE16C2FFDA5}|EventHive.API.csproj|solutionrelative:controllers\\ticketscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7ACAFE13-033F-479D-BA99-0A9F29779225}|EventHive.Api.csproj|c:\\users\\srikanth.ka\\project\\eventhive.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7ACAFE13-033F-479D-BA99-0A9F29779225}|EventHive.Api.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5C9134D0-6F2B-44AD-A2E0-9CE16C2FFDA5}|EventHive.API.csproj|c:\\users\\srikanth.ka\\source\\repos\\aspnet\\eventhive.api\\services\\paymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5C9134D0-6F2B-44AD-A2E0-9CE16C2FFDA5}|EventHive.API.csproj|solutionrelative:services\\paymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7ACAFE13-033F-479D-BA99-0A9F29779225}|EventHive.Api.csproj|c:\\users\\srikanth.ka\\project\\eventhive.api\\models\\auditlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7ACAFE13-033F-479D-BA99-0A9F29779225}|EventHive.Api.csproj|solutionrelative:models\\auditlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5C9134D0-6F2B-44AD-A2E0-9CE16C2FFDA5}|EventHive.API.csproj|c:\\users\\srikanth.ka\\source\\repos\\aspnet\\eventhive.api\\services\\ticketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5C9134D0-6F2B-44AD-A2E0-9CE16C2FFDA5}|EventHive.API.csproj|solutionrelative:services\\ticketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7ACAFE13-033F-479D-BA99-0A9F29779225}|EventHive.Api.csproj|c:\\users\\srikanth.ka\\project\\eventhive.api\\models\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7ACAFE13-033F-479D-BA99-0A9F29779225}|EventHive.Api.csproj|solutionrelative:models\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5C9134D0-6F2B-44AD-A2E0-9CE16C2FFDA5}|EventHive.API.csproj|c:\\users\\srikanth.ka\\source\\repos\\aspnet\\eventhive.api\\services\\eventservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5C9134D0-6F2B-44AD-A2E0-9CE16C2FFDA5}|EventHive.API.csproj|solutionrelative:services\\eventservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5C9134D0-6F2B-44AD-A2E0-9CE16C2FFDA5}|EventHive.API.csproj|c:\\users\\srikanth.ka\\source\\repos\\aspnet\\eventhive.api\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5C9134D0-6F2B-44AD-A2E0-9CE16C2FFDA5}|EventHive.API.csproj|solutionrelative:services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5C9134D0-6F2B-44AD-A2E0-9CE16C2FFDA5}|EventHive.API.csproj|c:\\users\\srikanth.ka\\source\\repos\\aspnet\\eventhive.api\\helpers\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5C9134D0-6F2B-44AD-A2E0-9CE16C2FFDA5}|EventHive.API.csproj|solutionrelative:helpers\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5C9134D0-6F2B-44AD-A2E0-9CE16C2FFDA5}|EventHive.API.csproj|c:\\users\\srikanth.ka\\source\\repos\\aspnet\\eventhive.api\\eventhive.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{5C9134D0-6F2B-44AD-A2E0-9CE16C2FFDA5}|EventHive.API.csproj|solutionrelative:eventhive.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5C9134D0-6F2B-44AD-A2E0-9CE16C2FFDA5}|EventHive.API.csproj|c:\\users\\srikanth.ka\\source\\repos\\aspnet\\eventhive.api\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5C9134D0-6F2B-44AD-A2E0-9CE16C2FFDA5}|EventHive.API.csproj|solutionrelative:dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5C9134D0-6F2B-44AD-A2E0-9CE16C2FFDA5}|EventHive.API.csproj|c:\\users\\srikanth.ka\\source\\repos\\aspnet\\eventhive.api\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5C9134D0-6F2B-44AD-A2E0-9CE16C2FFDA5}|EventHive.API.csproj|solutionrelative:dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5C9134D0-6F2B-44AD-A2E0-9CE16C2FFDA5}|EventHive.API.csproj|c:\\users\\srikanth.ka\\source\\repos\\aspnet\\eventhive.api\\dtos\\ticketbookingdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5C9134D0-6F2B-44AD-A2E0-9CE16C2FFDA5}|EventHive.API.csproj|solutionrelative:dtos\\ticketbookingdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5C9134D0-6F2B-44AD-A2E0-9CE16C2FFDA5}|EventHive.API.csproj|c:\\users\\srikanth.ka\\source\\repos\\aspnet\\eventhive.api\\dtos\\paymentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5C9134D0-6F2B-44AD-A2E0-9CE16C2FFDA5}|EventHive.API.csproj|solutionrelative:dtos\\paymentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5C9134D0-6F2B-44AD-A2E0-9CE16C2FFDA5}|EventHive.API.csproj|c:\\users\\srikanth.ka\\source\\repos\\aspnet\\eventhive.api\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5C9134D0-6F2B-44AD-A2E0-9CE16C2FFDA5}|EventHive.API.csproj|solutionrelative:models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5C9134D0-6F2B-44AD-A2E0-9CE16C2FFDA5}|EventHive.API.csproj|c:\\users\\srikanth.ka\\source\\repos\\aspnet\\eventhive.api\\models\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5C9134D0-6F2B-44AD-A2E0-9CE16C2FFDA5}|EventHive.API.csproj|solutionrelative:models\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5C9134D0-6F2B-44AD-A2E0-9CE16C2FFDA5}|EventHive.API.csproj|c:\\users\\srikanth.ka\\source\\repos\\aspnet\\eventhive.api\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5C9134D0-6F2B-44AD-A2E0-9CE16C2FFDA5}|EventHive.API.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5C9134D0-6F2B-44AD-A2E0-9CE16C2FFDA5}|EventHive.API.csproj|c:\\users\\srikanth.ka\\source\\repos\\aspnet\\eventhive.api\\models\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5C9134D0-6F2B-44AD-A2E0-9CE16C2FFDA5}|EventHive.API.csproj|solutionrelative:models\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5C9134D0-6F2B-44AD-A2E0-9CE16C2FFDA5}|EventHive.API.csproj|c:\\users\\srikanth.ka\\source\\repos\\aspnet\\eventhive.api\\migrations\\20250828084928_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5C9134D0-6F2B-44AD-A2E0-9CE16C2FFDA5}|EventHive.API.csproj|solutionrelative:migrations\\20250828084928_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7ACAFE13-033F-479D-BA99-0A9F29779225}|EventHive.Api.csproj|c:\\users\\srikanth.ka\\project\\eventhive.api\\migrations\\20250831113621_done.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7ACAFE13-033F-479D-BA99-0A9F29779225}|EventHive.Api.csproj|solutionrelative:migrations\\20250831113621_done.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -122,352 +70,205 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 14,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "launchSettings.json",
-              "DocumentMoniker": "C:\\Users\\srikanth.ka\\source\\repos\\ASPNET\\EventHive.API\\Properties\\launchSettings.json",
-              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
-              "ToolTip": "C:\\Users\\srikanth.ka\\source\\repos\\ASPNET\\EventHive.API\\Properties\\launchSettings.json",
-              "RelativeToolTip": "Properties\\launchSettings.json",
-              "ViewState": "AgIAABEAAAAAAAAAAAAkwBwAAAAcAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-08-29T14:02:00.916Z",
+              "DocumentIndex": 2,
+              "Title": "SeedData.cs",
+              "DocumentMoniker": "C:\\Users\\srikanth.ka\\project\\EventHive.Api\\Data\\SeedData.cs",
+              "RelativeDocumentMoniker": "Data\\SeedData.cs",
+              "ToolTip": "C:\\Users\\srikanth.ka\\project\\EventHive.Api\\Data\\SeedData.cs",
+              "RelativeToolTip": "Data\\SeedData.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAkwB0AAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T06:30:41.217Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "20250828085528_initial1.cs",
-              "DocumentMoniker": "C:\\Users\\srikanth.ka\\source\\repos\\ASPNET\\EventHive.API\\Migrations\\20250828085528_initial1.cs",
-              "RelativeDocumentMoniker": "Migrations\\20250828085528_initial1.cs",
-              "ToolTip": "C:\\Users\\srikanth.ka\\source\\repos\\ASPNET\\EventHive.API\\Migrations\\20250828085528_initial1.cs",
-              "RelativeToolTip": "Migrations\\20250828085528_initial1.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 6,
+              "Title": "EventsControllerTests.cs",
+              "DocumentMoniker": "C:\\Users\\srikanth.ka\\project\\EventHive.Tests\\EventsControllerTests.cs",
+              "RelativeDocumentMoniker": "..\\EventHive.Tests\\EventsControllerTests.cs",
+              "ToolTip": "C:\\Users\\srikanth.ka\\project\\EventHive.Tests\\EventsControllerTests.cs",
+              "RelativeToolTip": "..\\EventHive.Tests\\EventsControllerTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-28T08:55:28.736Z",
+              "WhenOpened": "2025-09-01T12:12:34.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BookingsControllerTests.cs",
+              "DocumentMoniker": "C:\\Users\\srikanth.ka\\project\\EventHive.Tests\\BookingsControllerTests.cs",
+              "RelativeDocumentMoniker": "..\\EventHive.Tests\\BookingsControllerTests.cs",
+              "ToolTip": "C:\\Users\\srikanth.ka\\project\\EventHive.Tests\\BookingsControllerTests.cs",
+              "RelativeToolTip": "..\\EventHive.Tests\\BookingsControllerTests.cs",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAgwHYAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T11:45:22.64Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
-              "Title": "20250828084928_initial.cs",
-              "DocumentMoniker": "C:\\Users\\srikanth.ka\\source\\repos\\ASPNET\\EventHive.API\\Migrations\\20250828084928_initial.cs",
-              "RelativeDocumentMoniker": "Migrations\\20250828084928_initial.cs",
-              "ToolTip": "C:\\Users\\srikanth.ka\\source\\repos\\ASPNET\\EventHive.API\\Migrations\\20250828084928_initial.cs",
-              "RelativeToolTip": "Migrations\\20250828084928_initial.cs",
+              "DocumentIndex": 7,
+              "Title": "EventHive.Tests.csproj",
+              "DocumentMoniker": "C:\\Users\\srikanth.ka\\project\\EventHive.Tests\\EventHive.Tests.csproj",
+              "RelativeDocumentMoniker": "..\\EventHive.Tests\\EventHive.Tests.csproj",
+              "ToolTip": "C:\\Users\\srikanth.ka\\project\\EventHive.Tests\\EventHive.Tests.csproj",
+              "RelativeToolTip": "..\\EventHive.Tests\\EventHive.Tests.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-28T08:49:29.166Z"
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-01T11:42:47.94Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 9,
-              "Title": "20250828080238_m6.cs",
-              "DocumentMoniker": "C:\\Users\\srikanth.ka\\source\\repos\\ASPNET\\EventHive.API\\Migrations\\20250828080238_m6.cs",
-              "RelativeDocumentMoniker": "Migrations\\20250828080238_m6.cs",
-              "ToolTip": "C:\\Users\\srikanth.ka\\source\\repos\\ASPNET\\EventHive.API\\Migrations\\20250828080238_m6.cs",
-              "RelativeToolTip": "Migrations\\20250828080238_m6.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAWAAAAAAAAAA==",
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\srikanth.ka\\project\\EventHive.Tests\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "..\\EventHive.Tests\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\srikanth.ka\\project\\EventHive.Tests\\UnitTest1.cs",
+              "RelativeToolTip": "..\\EventHive.Tests\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-28T08:02:38.94Z"
+              "WhenOpened": "2025-09-01T11:42:17.863Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "20250831113621_done.cs",
+              "DocumentMoniker": "C:\\Users\\srikanth.ka\\project\\EventHive.Api\\Migrations\\20250831113621_done.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250831113621_done.cs",
+              "ToolTip": "C:\\Users\\srikanth.ka\\project\\EventHive.Api\\Migrations\\20250831113621_done.cs",
+              "RelativeToolTip": "Migrations\\20250831113621_done.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T11:36:22.246Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 11,
-              "Title": "AppDbContextFactory.cs",
-              "DocumentMoniker": "C:\\Users\\srikanth.ka\\source\\repos\\ASPNET\\EventHive.API\\Data\\AppDbContextFactory.cs",
-              "RelativeDocumentMoniker": "Data\\AppDbContextFactory.cs",
-              "ToolTip": "C:\\Users\\srikanth.ka\\source\\repos\\ASPNET\\EventHive.API\\Data\\AppDbContextFactory.cs",
-              "RelativeToolTip": "Data\\AppDbContextFactory.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAApAAAAAAAAAA==",
+              "Title": "JwtService.cs",
+              "DocumentMoniker": "C:\\Users\\srikanth.ka\\project\\EventHive.Api\\Services\\JwtService.cs",
+              "RelativeDocumentMoniker": "Services\\JwtService.cs",
+              "ToolTip": "C:\\Users\\srikanth.ka\\project\\EventHive.Api\\Services\\JwtService.cs",
+              "RelativeToolTip": "Services\\JwtService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwBYAAAAzAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-28T08:00:23.166Z"
+              "WhenOpened": "2025-08-31T11:34:54.763Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\srikanth.ka\\project\\EventHive.Api\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\srikanth.ka\\project\\EventHive.Api\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAQwCYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T11:02:00.799Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BookingDtos.cs",
+              "DocumentMoniker": "C:\\Users\\srikanth.ka\\project\\EventHive.Api\\Dtos\\BookingDtos.cs",
+              "RelativeDocumentMoniker": "Dtos\\BookingDtos.cs",
+              "ToolTip": "C:\\Users\\srikanth.ka\\project\\EventHive.Api\\Dtos\\BookingDtos.cs",
+              "RelativeToolTip": "Dtos\\BookingDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T07:46:18.137Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "AdminController.cs",
-              "DocumentMoniker": "C:\\Users\\srikanth.ka\\source\\repos\\ASPNET\\EventHive.API\\Controllers\\AdminController.cs",
-              "RelativeDocumentMoniker": "Controllers\\AdminController.cs",
-              "ToolTip": "C:\\Users\\srikanth.ka\\source\\repos\\ASPNET\\EventHive.API\\Controllers\\AdminController.cs",
-              "RelativeToolTip": "Controllers\\AdminController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAgAAAAAAAAAA==",
+              "Title": "BookingsController.cs",
+              "DocumentMoniker": "C:\\Users\\srikanth.ka\\project\\EventHive.Api\\Controllers\\BookingsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\BookingsController.cs",
+              "ToolTip": "C:\\Users\\srikanth.ka\\project\\EventHive.Api\\Controllers\\BookingsController.cs",
+              "RelativeToolTip": "Controllers\\BookingsController.cs",
+              "ViewState": "AgIAAHEAAAAAAAAAAAAYwH8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-28T07:19:47.727Z",
+              "WhenOpened": "2025-08-31T07:45:14.521Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
               "Title": "PaymentsController.cs",
-              "DocumentMoniker": "C:\\Users\\srikanth.ka\\source\\repos\\ASPNET\\EventHive.API\\Controllers\\PaymentsController.cs",
+              "DocumentMoniker": "C:\\Users\\srikanth.ka\\project\\EventHive.Api\\Controllers\\PaymentsController.cs",
               "RelativeDocumentMoniker": "Controllers\\PaymentsController.cs",
-              "ToolTip": "C:\\Users\\srikanth.ka\\source\\repos\\ASPNET\\EventHive.API\\Controllers\\PaymentsController.cs",
+              "ToolTip": "C:\\Users\\srikanth.ka\\project\\EventHive.Api\\Controllers\\PaymentsController.cs",
               "RelativeToolTip": "Controllers\\PaymentsController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAfAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAqAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-28T07:18:41.684Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "TicketsController.cs",
-              "DocumentMoniker": "C:\\Users\\srikanth.ka\\source\\repos\\ASPNET\\EventHive.API\\Controllers\\TicketsController.cs",
-              "RelativeDocumentMoniker": "Controllers\\TicketsController.cs",
-              "ToolTip": "C:\\Users\\srikanth.ka\\source\\repos\\ASPNET\\EventHive.API\\Controllers\\TicketsController.cs",
-              "RelativeToolTip": "Controllers\\TicketsController.cs",
-              "ViewState": "AgIAAB4AAAAAAAAAAAAuwCcAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-28T07:17:09.217Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "EventsController.cs",
-              "DocumentMoniker": "C:\\Users\\srikanth.ka\\source\\repos\\ASPNET\\EventHive.API\\Controllers\\EventsController.cs",
-              "RelativeDocumentMoniker": "Controllers\\EventsController.cs",
-              "ToolTip": "C:\\Users\\srikanth.ka\\source\\repos\\ASPNET\\EventHive.API\\Controllers\\EventsController.cs",
-              "RelativeToolTip": "Controllers\\EventsController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAfAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-28T07:15:48.555Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "AuthController.cs",
-              "DocumentMoniker": "C:\\Users\\srikanth.ka\\source\\repos\\ASPNET\\EventHive.API\\Controllers\\AuthController.cs",
-              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
-              "ToolTip": "C:\\Users\\srikanth.ka\\source\\repos\\ASPNET\\EventHive.API\\Controllers\\AuthController.cs",
-              "RelativeToolTip": "Controllers\\AuthController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAXAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-28T07:10:49.933Z",
+              "WhenOpened": "2025-08-31T06:57:52.812Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 13,
-              "Title": "PaymentService.cs",
-              "DocumentMoniker": "C:\\Users\\srikanth.ka\\source\\repos\\ASPNET\\EventHive.API\\Services\\PaymentService.cs",
-              "RelativeDocumentMoniker": "Services\\PaymentService.cs",
-              "ToolTip": "C:\\Users\\srikanth.ka\\source\\repos\\ASPNET\\EventHive.API\\Services\\PaymentService.cs",
-              "RelativeToolTip": "Services\\PaymentService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAfAAAAAAAAAA==",
+              "Title": "AuditLog.cs",
+              "DocumentMoniker": "C:\\Users\\srikanth.ka\\project\\EventHive.Api\\Models\\AuditLog.cs",
+              "RelativeDocumentMoniker": "Models\\AuditLog.cs",
+              "ToolTip": "C:\\Users\\srikanth.ka\\project\\EventHive.Api\\Models\\AuditLog.cs",
+              "RelativeToolTip": "Models\\AuditLog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-28T07:09:44.736Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "TicketService.cs",
-              "DocumentMoniker": "C:\\Users\\srikanth.ka\\source\\repos\\ASPNET\\EventHive.API\\Services\\TicketService.cs",
-              "RelativeDocumentMoniker": "Services\\TicketService.cs",
-              "ToolTip": "C:\\Users\\srikanth.ka\\source\\repos\\ASPNET\\EventHive.API\\Services\\TicketService.cs",
-              "RelativeToolTip": "Services\\TicketService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAACjAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-28T07:08:06.756Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "EventService.cs",
-              "DocumentMoniker": "C:\\Users\\srikanth.ka\\source\\repos\\ASPNET\\EventHive.API\\Services\\EventService.cs",
-              "RelativeDocumentMoniker": "Services\\EventService.cs",
-              "ToolTip": "C:\\Users\\srikanth.ka\\source\\repos\\ASPNET\\EventHive.API\\Services\\EventService.cs",
-              "RelativeToolTip": "Services\\EventService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-28T07:06:58.802Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "AuthService.cs",
-              "DocumentMoniker": "C:\\Users\\srikanth.ka\\source\\repos\\ASPNET\\EventHive.API\\Services\\AuthService.cs",
-              "RelativeDocumentMoniker": "Services\\AuthService.cs",
-              "ToolTip": "C:\\Users\\srikanth.ka\\source\\repos\\ASPNET\\EventHive.API\\Services\\AuthService.cs",
-              "RelativeToolTip": "Services\\AuthService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-28T07:05:30.371Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "JwtService.cs",
-              "DocumentMoniker": "C:\\Users\\srikanth.ka\\source\\repos\\ASPNET\\EventHive.API\\Helpers\\JwtService.cs",
-              "RelativeDocumentMoniker": "Helpers\\JwtService.cs",
-              "ToolTip": "C:\\Users\\srikanth.ka\\source\\repos\\ASPNET\\EventHive.API\\Helpers\\JwtService.cs",
-              "RelativeToolTip": "Helpers\\JwtService.cs",
-              "ViewState": "AgIAACoAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-28T07:03:40.955Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 22,
-              "Title": "PaymentDto.cs",
-              "DocumentMoniker": "C:\\Users\\srikanth.ka\\source\\repos\\ASPNET\\EventHive.API\\DTOs\\PaymentDto.cs",
-              "RelativeDocumentMoniker": "DTOs\\PaymentDto.cs",
-              "ToolTip": "C:\\Users\\srikanth.ka\\source\\repos\\ASPNET\\EventHive.API\\DTOs\\PaymentDto.cs",
-              "RelativeToolTip": "DTOs\\PaymentDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAArAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-28T06:58:44.587Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "TicketBookingDto.cs",
-              "DocumentMoniker": "C:\\Users\\srikanth.ka\\source\\repos\\ASPNET\\EventHive.API\\DTOs\\TicketBookingDto.cs",
-              "RelativeDocumentMoniker": "DTOs\\TicketBookingDto.cs",
-              "ToolTip": "C:\\Users\\srikanth.ka\\source\\repos\\ASPNET\\EventHive.API\\DTOs\\TicketBookingDto.cs",
-              "RelativeToolTip": "DTOs\\TicketBookingDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-28T06:58:24.109Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "EventDto.cs",
-              "DocumentMoniker": "C:\\Users\\srikanth.ka\\source\\repos\\ASPNET\\EventHive.API\\DTOs\\EventDto.cs",
-              "RelativeDocumentMoniker": "DTOs\\EventDto.cs",
-              "ToolTip": "C:\\Users\\srikanth.ka\\source\\repos\\ASPNET\\EventHive.API\\DTOs\\EventDto.cs",
-              "RelativeToolTip": "DTOs\\EventDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA/AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-28T06:56:57.519Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "LoginDto.cs",
-              "DocumentMoniker": "C:\\Users\\srikanth.ka\\source\\repos\\ASPNET\\EventHive.API\\DTOs\\LoginDto.cs",
-              "RelativeDocumentMoniker": "DTOs\\LoginDto.cs",
-              "ToolTip": "C:\\Users\\srikanth.ka\\source\\repos\\ASPNET\\EventHive.API\\DTOs\\LoginDto.cs",
-              "RelativeToolTip": "DTOs\\LoginDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-28T06:56:44.107Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "RegisterDto.cs",
-              "DocumentMoniker": "C:\\Users\\srikanth.ka\\source\\repos\\ASPNET\\EventHive.API\\DTOs\\RegisterDto.cs",
-              "RelativeDocumentMoniker": "DTOs\\RegisterDto.cs",
-              "ToolTip": "C:\\Users\\srikanth.ka\\source\\repos\\ASPNET\\EventHive.API\\DTOs\\RegisterDto.cs",
-              "RelativeToolTip": "DTOs\\RegisterDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA5AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-28T06:56:30.587Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 23,
-              "Title": "Payment.cs",
-              "DocumentMoniker": "C:\\Users\\srikanth.ka\\source\\repos\\ASPNET\\EventHive.API\\Models\\Payment.cs",
-              "RelativeDocumentMoniker": "Models\\Payment.cs",
-              "ToolTip": "C:\\Users\\srikanth.ka\\source\\repos\\ASPNET\\EventHive.API\\Models\\Payment.cs",
-              "RelativeToolTip": "Models\\Payment.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-28T06:54:28.36Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\srikanth.ka\\source\\repos\\ASPNET\\EventHive.API\\appsettings.json",
-              "RelativeDocumentMoniker": "appsettings.json",
-              "ToolTip": "C:\\Users\\srikanth.ka\\source\\repos\\ASPNET\\EventHive.API\\appsettings.json",
-              "RelativeToolTip": "appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAnAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-08-28T06:50:23.064Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\srikanth.ka\\source\\repos\\ASPNET\\EventHive.API\\Program.cs",
-              "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "C:\\Users\\srikanth.ka\\source\\repos\\ASPNET\\EventHive.API\\Program.cs",
-              "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAxwFIAAAA1AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-28T06:49:04.81Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-31T06:37:31.557Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 10,
-              "Title": "AppDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\srikanth.ka\\source\\repos\\ASPNET\\EventHive.API\\Data\\AppDbContext.cs",
-              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
-              "ToolTip": "C:\\Users\\srikanth.ka\\source\\repos\\ASPNET\\EventHive.API\\Data\\AppDbContext.cs",
-              "RelativeToolTip": "Data\\AppDbContext.cs",
-              "ViewState": "AgIAAAIAAAAAAAAAAAAAAAsAAAA2AAAAAAAAAA==",
+              "Title": "Booking.cs",
+              "DocumentMoniker": "C:\\Users\\srikanth.ka\\project\\EventHive.Api\\Models\\Booking.cs",
+              "RelativeDocumentMoniker": "Models\\Booking.cs",
+              "ToolTip": "C:\\Users\\srikanth.ka\\project\\EventHive.Api\\Models\\Booking.cs",
+              "RelativeToolTip": "Models\\Booking.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-28T06:45:00.061Z"
+              "WhenOpened": "2025-08-31T05:20:31.673Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "EventHive.API.csproj",
-              "DocumentMoniker": "C:\\Users\\srikanth.ka\\source\\repos\\ASPNET\\EventHive.API\\EventHive.API.csproj",
-              "RelativeDocumentMoniker": "EventHive.API.csproj",
-              "ToolTip": "C:\\Users\\srikanth.ka\\source\\repos\\ASPNET\\EventHive.API\\EventHive.API.csproj",
-              "RelativeToolTip": "EventHive.API.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-08-28T06:39:58.525Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 24,
-              "Title": "Ticket.cs",
-              "DocumentMoniker": "C:\\Users\\srikanth.ka\\source\\repos\\ASPNET\\EventHive.API\\Models\\Ticket.cs",
-              "RelativeDocumentMoniker": "Models\\Ticket.cs",
-              "ToolTip": "C:\\Users\\srikanth.ka\\source\\repos\\ASPNET\\EventHive.API\\Models\\Ticket.cs",
-              "RelativeToolTip": "Models\\Ticket.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "DocumentIndex": 8,
+              "Title": "EventsController.cs",
+              "DocumentMoniker": "C:\\Users\\srikanth.ka\\project\\EventHive.Api\\Controllers\\EventsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EventsController.cs",
+              "ToolTip": "C:\\Users\\srikanth.ka\\project\\EventHive.Api\\Controllers\\EventsController.cs",
+              "RelativeToolTip": "Controllers\\EventsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFcAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-28T06:38:29.822Z"
+              "WhenOpened": "2025-08-31T04:56:05.394Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 0,
+              "Title": "EventDtos.cs",
+              "DocumentMoniker": "C:\\Users\\srikanth.ka\\project\\EventHive.Api\\Dtos\\EventDtos.cs",
+              "RelativeDocumentMoniker": "Dtos\\EventDtos.cs",
+              "ToolTip": "C:\\Users\\srikanth.ka\\project\\EventHive.Api\\Dtos\\EventDtos.cs",
+              "RelativeToolTip": "Dtos\\EventDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T04:41:15.153Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
               "Title": "Event.cs",
-              "DocumentMoniker": "C:\\Users\\srikanth.ka\\source\\repos\\ASPNET\\EventHive.API\\Models\\Event.cs",
+              "DocumentMoniker": "C:\\Users\\srikanth.ka\\project\\EventHive.Api\\Models\\Event.cs",
               "RelativeDocumentMoniker": "Models\\Event.cs",
-              "ToolTip": "C:\\Users\\srikanth.ka\\source\\repos\\ASPNET\\EventHive.API\\Models\\Event.cs",
+              "ToolTip": "C:\\Users\\srikanth.ka\\project\\EventHive.Api\\Models\\Event.cs",
               "RelativeToolTip": "Models\\Event.cs",
-              "ViewState": "AgIAAAQAAAAAAAAAAAAzwAwAAAAFAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-28T06:38:19.104Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 25,
-              "Title": "User.cs",
-              "DocumentMoniker": "C:\\Users\\srikanth.ka\\source\\repos\\ASPNET\\EventHive.API\\Models\\User.cs",
-              "RelativeDocumentMoniker": "Models\\User.cs",
-              "ToolTip": "C:\\Users\\srikanth.ka\\source\\repos\\ASPNET\\EventHive.API\\Models\\User.cs",
-              "RelativeToolTip": "Models\\User.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-28T06:38:02.82Z"
+              "WhenOpened": "2025-08-31T04:40:58.966Z"
             }
           ]
         }

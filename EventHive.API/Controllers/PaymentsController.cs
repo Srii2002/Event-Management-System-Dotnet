@@ -1,26 +1,69 @@
-﻿using EventHive.API.DTOs;
-using EventHive.API.Services;
+﻿using EventHive.Api.Data;
+using EventHive.Api.Models;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
 
-namespace EventHive.API.Controllers
+namespace EventHive.Api.Controllers
 {
     [ApiController]
     [Route("api/[controller]")]
     public class PaymentsController : ControllerBase
     {
-        private readonly PaymentService _paymentService;
+        private readonly AppDbContext _db;
 
-        public PaymentsController(PaymentService paymentService) => _paymentService = paymentService;
-
-        // Simple payment endpoint - no Stripe/PayPal integration as requested
-        [Authorize]
-        [HttpPost("pay")]
-        public async Task<IActionResult> Pay([FromBody] PaymentDto dto)
+        public PaymentsController(AppDbContext db)
         {
-            // In real app: validate ticket belongs to user, amount correctness, etc.
-            var payment = await _paymentService.RecordPaymentAsync(dto.TicketId, dto.Amount, dto.PaymentReference);
-            return Ok(payment);
+            _db = db;
         }
+
+        // POST: api/payments/pay/5
+        [Authorize] // user must be logged in
+        [HttpPost("pay/{bookingId}")]
+        public async Task<IActionResult> Pay(int bookingId, [FromBody] PaymentRequest request)
+        {
+            var booking = await _db.Bookings
+                .Include(b => b.Event)
+                .FirstOrDefaultAsync(b => b.Id == bookingId);
+
+            if (booking == null)
+                return NotFound(new { message = "Booking not found" });
+
+            if (request == null)
+                return BadRequest(new { message = "Invalid payment request" });
+
+            if (request.Success)
+            {
+                booking.Status = BookingStatus.Paid;
+                await _db.SaveChangesAsync();
+
+                return Ok(new
+                {
+                    message = "Payment successful",
+                    bookingId = booking.Id,
+                    status = booking.Status.ToString()
+                });
+            }
+            else
+            {
+                booking.Status = BookingStatus.Pending;
+                await _db.SaveChangesAsync();
+
+                return Ok(new
+                {
+                    message = "Payment failed, booking pending",
+                    bookingId = booking.Id,
+                    status = booking.Status.ToString()
+                });
+            }
+        }
+    }
+
+    // DTO for payment request
+    public class PaymentRequest
+    {
+        public bool Success { get; set; }
+        public string? PaymentMethod { get; set; } // e.g., Card/UPI/Wallet
+        public string? TransactionId { get; set; }
     }
 }

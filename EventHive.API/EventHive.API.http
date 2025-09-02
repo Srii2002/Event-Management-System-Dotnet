@@ -1,6 +1,6 @@
-@EventHive.API_HostAddress = http://localhost:5271
+@EventHive.Api_HostAddress = http://localhost:5270
 
-GET {{EventHive.API_HostAddress}}/weatherforecast/
+GET {{EventHive.Api_HostAddress}}/weatherforecast/
 Accept: application/json
 
 ###

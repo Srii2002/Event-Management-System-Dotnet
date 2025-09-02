@@ -1,7 +1,7 @@
 ﻿using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Design;
 
-namespace EventHive.API.Data
+namespace EventHive.Api.Data
 {
     public class AppDbContextFactory : IDesignTimeDbContextFactory<AppDbContext>
     {
@@ -9,8 +9,8 @@ namespace EventHive.API.Data
         {
             var optionsBuilder = new DbContextOptionsBuilder<AppDbContext>();
 
-            // ⚡ IMPORTANT: Put the same connection string as in appsettings.json
-            optionsBuilder.UseSqlServer("Data Source=LP-PF28C18J\\SQLEXPRESS;Initial Catalog=Eventmanagedb;Integrated Security=True;Trust Server Certificate=True");
+            // IMPORTANT: match your connection string name from appsettings.json
+            optionsBuilder.UseSqlServer("Server=localhost;Database=EventHiveDb;Trusted_Connection=True;TrustServerCertificate=True;");
 
             return new AppDbContext(optionsBuilder.Options);
         }

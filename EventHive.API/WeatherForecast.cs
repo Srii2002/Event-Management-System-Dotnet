@@ -1,4 +1,4 @@
-namespace EventHive.API
+namespace EventHive.Api
 {
     public class WeatherForecast
     {
